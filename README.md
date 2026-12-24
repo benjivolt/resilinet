@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e5484d,55:f76b15,100:1a1a1f&height=210&section=header&text=ResiliNet&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=When%20one%20hospital%20fills%20up%2C%20who%20loses%20access%20to%20care%3F&descAlignY=58&descSize=19" width="100%" alt="ResiliNet: when one hospital fills up, who loses access to care?"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=ResiliNet&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=When%20one%20hospital%20fills%20up%2C%20who%20loses%20access%20to%20care%3F&descAlignY=58&descSize=19" width="100%" alt="ResiliNet: when one hospital fills up, who loses access to care?"/>
 
-<a href="https://resilinet-gztw.onrender.com/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=F76B15&center=true&vCenter=true&width=760&lines=SEIR+epidemic+%E2%86%92+weekly+bed+need+for+230+census+tracts;Distance-weighted+allocation+across+9+Boston+hospitals;Overflow+rerouting+%2B+what-if+closures+and+bed+cuts;Close+a+hospital.+Watch+the+city+respond." alt="SEIR epidemic to weekly bed need, allocation across 9 hospitals, overflow rerouting, what-if closures"/></a>
+<a href="https://resilinet-gztw.onrender.com/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=760&lines=SEIR+epidemic+%E2%86%92+weekly+bed+need+for+230+census+tracts;Distance-weighted+allocation+across+9+Boston+hospitals;Overflow+rerouting+%2B+what-if+closures+and+bed+cuts;Close+a+hospital.+Watch+the+city+respond." alt="SEIR epidemic to weekly bed need, allocation across 9 hospitals, overflow rerouting, what-if closures"/></a>
 
 <p>
-  <a href="https://resilinet-gztw.onrender.com/"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-resilinet--gztw.onrender.com-e5484d?style=for-the-badge" alt="Live demo"/></a>
+  <a href="https://resilinet-gztw.onrender.com/"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-resilinet--gztw.onrender.com-1f6f9f?style=for-the-badge" alt="Live demo"/></a>
   <a href="https://youtu.be/zNkBcC58YjI"><img src="https://img.shields.io/badge/Demo%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video"/></a>
   <a href="https://ds-x-hackathon-2026.devpost.com/"><img src="https://img.shields.io/badge/BU%20Spark!-DS%2BX%20Hackathon%202026-003865?style=for-the-badge&logo=devpost&logoColor=white" alt="BU Spark! DS+X Hackathon 2026"/></a>
 </p>
