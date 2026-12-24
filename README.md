@@ -2,11 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=ResiliNet&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=When%20one%20hospital%20fills%20up%2C%20who%20loses%20access%20to%20care%3F&descAlignY=58&descSize=19" width="100%" alt="ResiliNet: when one hospital fills up, who loses access to care?"/>
 
-<a href="https://resilinet-gztw.onrender.com/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=760&lines=SEIR+epidemic+%E2%86%92+weekly+bed+need+for+230+census+tracts;Distance-weighted+allocation+across+9+Boston+hospitals;Overflow+rerouting+%2B+what-if+closures+and+bed+cuts;Close+a+hospital.+Watch+the+city+respond." alt="SEIR epidemic to weekly bed need, allocation across 9 hospitals, overflow rerouting, what-if closures"/></a>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=760&lines=SEIR+epidemic+%E2%86%92+weekly+bed+need+for+230+census+tracts;Distance-weighted+allocation+across+9+Boston+hospitals;Overflow+rerouting+%2B+what-if+closures+and+bed+cuts;Close+a+hospital.+Watch+the+city+respond." alt="SEIR epidemic to weekly bed need, allocation across 9 hospitals, overflow rerouting, what-if closures"/>
 
 <p>
-  <a href="https://resilinet-gztw.onrender.com/"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-resilinet--gztw.onrender.com-1f6f9f?style=for-the-badge" alt="Live demo"/></a>
-  <a href="https://youtu.be/zNkBcC58YjI"><img src="https://img.shields.io/badge/Demo%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video"/></a>
   <a href="https://ds-x-hackathon-2026.devpost.com/"><img src="https://img.shields.io/badge/BU%20Spark!-DS%2BX%20Hackathon%202026-003865?style=for-the-badge&logo=devpost&logoColor=white" alt="BU Spark! DS+X Hackathon 2026"/></a>
 </p>
 
@@ -23,9 +21,9 @@
   <img src="https://img.shields.io/badge/pytest-73%20passing-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest: 73 passing"/>
 </p>
 
-<a href="https://resilinet-gztw.onrender.com/"><img src="docs/assets/readme/demo.gif" width="100%" alt="The live site stepping through eight simulated weeks of an outbreak in Suffolk County"/></a>
+<img src="docs/assets/readme/demo.gif" width="100%" alt="The website stepping through eight simulated weeks of an outbreak in Suffolk County"/>
 
-<sub>The <a href="https://resilinet-gztw.onrender.com/">live site</a> stepping through eight simulated weeks. Each census tract is coloured by its access-to-care score; the bars on the right show how full each hospital is.</sub>
+<sub>The website stepping through eight simulated weeks. Each census tract is coloured by its access-to-care score; the bars on the right show how full each hospital is.</sub>
 
 <br/><br/>
 
@@ -34,12 +32,6 @@
 | Suffolk County census tracts | acute-care hospitals | simulated weeks per run | automated tests |
 
 </div>
-
-## 🎬 Demo video
-
-<a href="https://youtu.be/zNkBcC58YjI"><img src="https://img.youtube.com/vi/zNkBcC58YjI/maxresdefault.jpg" width="100%" alt="Watch the ResiliNet demo video on YouTube"/></a>
-
-<p align="center"><a href="https://youtu.be/zNkBcC58YjI"><b>▶ Watch the demo on YouTube</b></a> · <a href="https://resilinet-gztw.onrender.com/"><b>Open the live site</b></a> (the free server can take about a minute to wake up)</p>
 
 ## 💡 The idea
 
@@ -69,19 +61,13 @@ This is [Ben Gershenovich](https://github.com/benjivolt)'s copy of the team repo
 
 | Links | |
 |---|---|
-| Live website | <https://resilinet-gztw.onrender.com/> |
-| Demo video | <https://youtu.be/zNkBcC58YjI> |
 | Team repository | <https://github.com/d-safro/DS-X-hackathon-2026> |
 | DS+X Devpost | <https://ds-x-hackathon-2026.devpost.com/> |
 | Hackachusetts project page | <https://www.sundai.club/projects/6054f32f-e27c-4e84-b7ed-afc7b917a3fc> |
 
 ## Contents
 
-[Demo video](#-demo-video) · [My part](#-my-part) · [Try it online](#try-it-online) · [Quick start](#quick-start) · [Try a scenario](#try-a-scenario) · [The problem](#the-problem) · [What it does](#what-it-does) · [How it works](#how-it-works) · [Data](#data) · [Validation](#validation) · [Assumptions and limitations](#assumptions-and-limitations) · [Ethics](#ethics-and-responsibility) · [Architecture](#architecture) · [Development documentation](#development-documentation) · [Team](#team)
-
-## Try it online
-
-Open **<https://resilinet-gztw.onrender.com/>**. It is the SvelteKit website over the same weekly model, running on a free Render server, so the first visit after a quiet spell takes about a minute. Close a hospital or cut its beds from **What if...?** (top right), step through the weeks with the bar at the bottom, and open **Scenario lab** for the reroute ledger and **What would help**. The same site also runs locally (see [The website](#the-website)).
+[My part](#-my-part) · [Quick start](#quick-start) · [Try a scenario](#try-a-scenario) · [The problem](#the-problem) · [What it does](#what-it-does) · [How it works](#how-it-works) · [Data](#data) · [Validation](#validation) · [Assumptions and limitations](#assumptions-and-limitations) · [Ethics](#ethics-and-responsibility) · [Architecture](#architecture) · [Development documentation](#development-documentation) · [Team](#team)
 
 ## Quick start
 
@@ -294,7 +280,7 @@ scripts/                 smoke test, verification, backtest, benchmark
 tests/                   automated tests
 contracts/               definitions of every object passed between stages
 docs/                    equations, weekly state machine, decisions, walkthrough
-frontend/                SvelteKit website + FastAPI wrapper (the live site)
+frontend/                SvelteKit website + FastAPI wrapper
 seir/                    a second, more detailed daily model
 ```
 
@@ -318,7 +304,7 @@ A second, more detailed model built earlier in the weekend: a daily metapopulati
 
 ### The website
 
-A SvelteKit site over both models, served by a small FastAPI app. It is live at <https://resilinet-gztw.onrender.com/>. To run it locally you need Node 20+ as well as Python:
+A SvelteKit site over both models, served by a small FastAPI app. To run it locally you need Node 20+ as well as Python:
 
 ```bash
 pip install -r requirements.txt -r seir/requirements.txt -r frontend/api/requirements.txt
