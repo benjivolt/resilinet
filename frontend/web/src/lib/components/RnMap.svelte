@@ -10,11 +10,12 @@
 
 	setWorkerUrl(workerUrl);
 
-	// CARTO watermarks tiles requested without a key; set VITE_CARTO_KEY in frontend/web/.env.
+	// CARTO watermarks tiles requested without a key (VITE_CARTO_KEY in frontend/web/.env),
+	// so without one use OpenStreetMap tiles, inverted to match the dark theme.
 	const cartoKey: string | undefined = import.meta.env.VITE_CARTO_KEY;
 	const basemapTiles = cartoKey
 		? [`https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}@2x.png?key=${encodeURIComponent(cartoKey)}`]
-		: ['a', 'b', 'c', 'd'].map((s) => `https://${s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png`);
+		: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'];
 
 	let el: HTMLDivElement;
 	let map: MLMap | null = null;
@@ -189,12 +190,12 @@
 						type: 'raster',
 						tiles: basemapTiles,
 						tileSize: 256,
-						attribution: '© OpenStreetMap contributors © CARTO'
+						attribution: cartoKey ? '© OpenStreetMap contributors © CARTO' : '© OpenStreetMap contributors'
 					}
 				},
 				layers: [
 					{ id: 'bg', type: 'background', paint: { 'background-color': '#0e0e10' } },
-					{ id: 'carto', type: 'raster', source: 'carto', paint: { 'raster-opacity': 0.75, 'raster-saturation': -0.6 } }
+					{ id: 'carto', type: 'raster', source: 'carto', paint: cartoKey ? { 'raster-opacity': 0.75, 'raster-saturation': -0.6 } : { 'raster-opacity': 0.4, 'raster-saturation': -1, 'raster-brightness-min': 1, 'raster-brightness-max': 0 } }
 				]
 			},
 			center: [-71.06, 42.33],
